@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Singkat - Kecamatan Babulu</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <s…
+[13.29, 3/12/2026] Prof. Dr.M.Adrian M S.Kom: <!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Singkat - Kecamatan Babulu</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CUSTOM CSS UNTUK EFEK SEJARAH -->
+    <style>
+        /* Efek melayang halus saat kursor diarahkan ke kartu */
+        .sejarah-card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .sejarah-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 35px -10px rgba(37, 99, 235, 0.15);
+        }
+
+        /* Efek titik timeline menyala / berdenyut */
+        .timeline-pulse {
+            position: relative;
+        }
+        .timeline-pulse::after {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 9999px;
+            background: currentColor;
+            opacity: 0.25;
+            animation: pulseGlow 2s infinite;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); opacity: 0.25; }
+            50% { transform: scale(1.6); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-slate-50 antialiased">
+
+    <!-- NAVBAR SEDERHANA -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="org-card w-28 bg-blue-600 text-white rounded-2xl p-3 shadow-md text-center mx-auto">
+  <img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQam6q4weQz7-HT1-ZI9U2z_SMQ36FgQ-z9s32_88NmTQ&s"
+    alt="Logo"
+    class="w-12 h-12 rounded-full object-cover mx-auto border-2 border-white shadow-sm"
+  />
+</div>
+                <div>
+                    <h1 class="font-extrabold text-gray-900 text-base sm:text-lg leading-tight">Kecamatan Babulu</h1>
+                    <p class="text-xs text-gray-500 font-medium">Kabupaten Penajam Paser Utara</p>
+                </div>
+            </div>
+            <nav class="flex items-center gap-6 text-sm font-semibold text-gray-700">
+
+            </nav>
+        </div>
+    </header>
+
+    <!-- UTAMA: BAGIAN SEJARAH SINGKAT -->
+    <main class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <section id="sejarah" class="scroll-mt-24">
+            
+            <div class="sejarah-card-hover relative bg-white border border-gray-200/80 rounded-3xl p-6 sm:p-10 shadow-lg shadow-slate-200/50 mb-12 overflow-hidden">
+                <!-- Aksen Garis Atas Gradasi -->
+                <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-brand-600 via-blue-500 to-cyan-500"></div>
+
+                <!-- Dekorasi Lingkaran Latar Belakang -->
+                <div class="absolute -right-16 -top-16 w-64 h-64 bg-brand-50 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
+                    
+                    <!-- Kolom Kiri: Sorotan Tanggal Berdiri (Kartu Premium) -->
+                    <div class="lg:col-span-4 bg-gradient-to-br from-brand-900 via-brand-800 to-blue-800 text-white rounded-2xl p-6 sm:p-7 shadow-xl relative overflow-hidden group">
+                        <!-- Ikon Latar Transparan -->
+                        <i class="fa-solid fa-building-columns absolute -right-6 -bottom-6 text-9xl text-white/5 pointer-events-none group-hover:scale-110 transition-transform duration-500"></i>
+                        
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold bg-white/15 backdrop-blur-md text-blue-100 rounded-full mb-4 border border-white/20">
+                            <i class="fa-regular fa-calendar-check text-cyan-300"></i>
+                            Sejarah Singkat
+                        </span>
+
+                        <p class="text-xs uppercase tracking-widest text-blue-200 font-bold">Resmi Berdiri Sejak</p>
+                        <div class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-1 mb-3 text-white">
+                            25 Sept 1996
+                        </div>
+                        <p class="text-sm text-blue-100/90 leading-relaxed mb-6">
+                            Pusat penyelenggaraan pemerintahan, koordinasi kewilayahan, dan pelayanan publik Kabupaten Penajam Paser Utara.
+                        </p>
+
+                        <div class="pt-4 border-t border-white/15 flex items-center gap-3 text-xs text-blue-100">
+                            <div class="w-9 h-9 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 border border-white/10">
+                                <i class="fa-solid fa-map-location-dot text-cyan-300 text-sm"></i>
+                            </div>
+                            <span class="font-medium">Kecamatan Babulu, Kab. Penajam Paser Utara</span>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Narasi Sejarah dengan Timeline Interaktif -->
+                    <div class="lg:col-span-8">
+                        <h3 class="text-2xl font-extrabold text-brand-900 mb-6 flex items-center gap-3">
+                            <span class="w-11 h-11 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-lg border border-brand-100 shrink-0 shadow-2xs">
+                                <i class="fa-solid fa-book-open"></i>
+                            </span>
+                            Sejarah Berdirinya Kantor Kecamatan Babulu
+                        </h3>
+
+                        <div class="relative pl-6 sm:pl-8 border-l-2 border-brand-200 space-y-6 text-sm sm:text-base text-gray-700 leading-relaxed">
+                            
+                            <!-- Poin Timeline 1 -->
+                            <div class="relative group">
+                                <span class="timeline-pulse absolute -left-[31px] sm:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-brand-600 ring-4 ring-brand-50 text-brand-600"></span>
+                                <div class="bg-slate-50/70 p-4 sm:p-5 rounded-2xl border border-gray-100 transition-colors group-hover:bg-brand-50/40 group-hover:border-brand-100">
+                                    <p>
+                                        Kantor Kecamatan Babulu mulai berdiri pada tanggal <strong class="text-brand-900 font-bold bg-brand-100/70 px-1.5 py-0.5 rounded">25 September 1996</strong> sebagai pusat penyelenggaraan pemerintahan, koordinasi kewilayahan, serta pelayanan administrasi bagi masyarakat di wilayah Kecamatan Babulu. Kehadirannya menjadi tonggak penting dalam mendekatkan layanan pemerintah kepada warga sekaligus mendukung tata kelola pemerintahan di tingkat kecamatan.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Poin Timeline 2 -->
+                            <div class="relative group">
+                                <span class="timeline-pulse absolute -left-[31px] sm:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-blue-50 text-blue-500"></span>
+                                <div class="bg-slate-50/70 p-4 sm:p-5 rounded-2xl border border-gray-100 transition-colors group-hover:bg-blue-50/40 group-hover:border-blue-100">
+                                    <p>
+                                        Sejak berdiri pada 25 September 1996 hingga kini, wilayah Kecamatan Babulu terus berkembang seiring pertumbuhan penduduk, sektor pertanian dan usaha tani, serta pembangunan infrastruktur dan fasilitas publik di Kabupaten Penajam Paser Utara. Kantor kecamatan berperan sebagai penghubung antara kebijakan daerah dan kebutuhan masyarakat di desa-desa wilayah Babulu.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Poin Timeline 3 -->
+                            <div class="relative group">
+                                <span class="timeline-pulse absolute -left-[31px] sm:-left-[35px] top-1.5 w-4 h-4 rounded-full bg-cyan-500 ring-4 ring-cyan-50 text-cyan-500"></span>
+                                <div class="bg-slate-50/70 p-4 sm:p-5 rounded-2xl border border-gray-100 transition-colors group-hover:bg-cyan-50/40 group-hover:border-cyan-100">
+                                    <p>
+                                        Memasuki perkembangan zaman, Kantor Kecamatan Babulu terus berbenah untuk menghadirkan pelayanan yang tertib, responsif, dan terintegrasi—baik melalui peningkatan kualitas aparatur maupun penguatan layanan administrasi publik agar semakin mudah diakses oleh seluruh lapisan masyarakat.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>

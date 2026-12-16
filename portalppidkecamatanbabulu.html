@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Layanan Informasi Publik - PPID</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .tab-active { border-bottom: 3px solid #2563eb; color: #2563eb; font-weight: 600; }
+        .modal-blur { backdrop-filter: blur(4px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <!-- Navbar Header -->
+    <header class="bg-blue-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-white p-2 rounded-lg text-blue-900 font-bold text-xl">
+                    <i class="fa-solid fa-landmark"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg leading-tight">PORTAL PPID</h1>
+                    <p class="text-xs text-blue-200">Pejabat Pengelola Informasi dan Dokumentasi</p>
+                </div>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                <a href="#beranda" class="hover:text-blue-300 transition">Beranda</a>
+                <a href="#informasi-publik" class="hover:text-blue-300 transition">Informasi Publik</a>
+                <a href="#layanan-online" class="hover:text-blue-300 transition">Layanan Online</a>
+                <a href="#profil" class="hover:text-blue-300 transition">Profil & Petugas</a>
+                <a href="#prosedur" class="hover:text-blue-300 transition">SOP & Regulasi</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blue-950 px-4 pt-2 pb-4 space-y-2 text-sm">
+            <a href="#beranda" class="block py-2 hover:bg-blue-800 rounded px-2">Beranda</a>
+            <a href="#informasi-publik" class="block py-2 hover:bg-blue-800 rounded px-2">Informasi Publik</a>
+            <a href="#layanan-online" class="block py-2 hover:bg-blue-800 rounded px-2">Layanan Online</a>
+            <a href="#profil" class="block py-2 hover:bg-blue-800 rounded px-2">Profil & Petugas</a>
+            <a href="#prosedur" class="block py-2 hover:bg-blue-800 rounded px-2">SOP & Regulasi</a>
+        </div>
+    </header>
+
+    <!-- Hero Section / Header Banner -->
+    <section id="beranda" class="bg-gradient-to-r from-blue-900 to-indigo-800 text-white py-12 px-4">
+        <div class="container mx-auto text-center max-w-4xl">
+            <span class="bg-blue-700/50 text-blue-200 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Keterbukaan Informasi Publik</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold my-4 leading-tight">Layanan Informasi & Dokumentasi Publik</h2>
+            <p class="text-blue-100 text-base md:text-lg mb-8 max-w-2xl mx-auto">
+                Komitmen kami dalam memberikan kemudahan akses informasi publik yang akurat, transparan, dan akuntabel kepada masyarakat.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#layanan-online" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transition duration-200">
+                    <i class="fa-solid fa-paper-plane mr-2"></i> Permohonan Informasi
+                </a>
+                <a href="#informasi-publik" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-lg border border-white/30 backdrop-blur-sm transition duration-200">
+                    <i class="fa-solid fa-search mr-2"></i> Cari Informasi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maklumat Pelayanan Banner -->
+    <section class="bg-amber-50 border-y border-amber-200 py-6 px-4">
+        <div class="container mx-auto max-w-5xl flex flex-col md:flex-row items-center gap-4">
+            <div class="text-amber-600 text-4xl font-bold flex-shrink-0">
+                <i class="fa-solid fa-certificate"></i>
+            </div>
+            <div>
+                <h3 class="text-amber-900 font-bold text-lg">MAKLUMAT PELAYANAN PPID</h3>
+                <p class="text-amber-800 text-sm italic">
+                    "Kami Siap Memberikan Pelayanan Sesuai Dengan Standar Pelayanan dan Apabila Yang Telah Ditetapkan Serta Melakukan Upaya Perbaikan Secara Terus Menerus dan Apabila Tidak Menepati janji Ini, Kami Siap Menerima Saksi Dan/Atau Memberikan Kompensasi Sesuai Dengan Ketentuan Peratuan Perundang-Undangan Yang Berlaku"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto px-4 py-10 flex-grow max-w-7xl space-y-16">
+
+        <!-- Section 1: Daftar Informasi Publik -->
+        <section id="informasi-publik" class="scroll-mt-20">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Daftar Informasi Publik</h2>
+                <p class="text-slate-600 text-sm mt-1">Akses dokumen dan dokumen publik sesuai klasifikasi keterbukaan informasi</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex justify-center border-b border-slate-200 mb-6 overflow-x-auto">
+                <button onclick="switchTab('berkala')" id="tab-berkala" class="tab-btn tab-active px-6 py-3 text-sm flex items-center gap-2 whitespace-nowrap">
+                    <i class="fa-solid fa-calendar-check"></i> Wajib Disediakan Berkala
+                </button>
+                <button onclick="switchTab('setiap-saat')" id="tab-setiap-saat" class="tab-btn px-6 py-3 text-sm text-slate-500 hover:text-blue-600 flex items-center gap-2 whitespace-nowrap">
+                    <i class="fa-solid fa-clock"></i> Disediakan Setiap Saat
+                </button>
+                <button onclick="switchTab('dikecualikan')" id="tab-dikecualikan" class="tab-btn px-6 py-3 text-sm text-slate-500 hover:text-blue-600 flex items-center gap-2 whitespace-nowrap">
+                    <i class="fa-solid fa-user-lock"></i> Informasi Dikecualikan
+                </button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="bg-white rounded-xl shadow-md border border-slate-100 p-6">
+                <!-- Berkala -->
+                <div id="content-berkala" class="tab-content block">
+                    <h3 class="font-bold text-lg mb-4 text-blue-900 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-info text-blue-600"></i> Informasi Publik yang Wajib Disediakan Secara Berkala
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Laporan Kebijakan</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Laporan Kinerja Instansi Pemerintah (LKjIP)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Diperbarui setiap akhir tahun anggaran.</p>
+                            <button onclick="showMockDownload('LKjIP Laporan Kinerja')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Keuangan</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Ringkasan Rencana Kerja & Anggaran (RKA)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Transparansi alokasi dan penganggaran operasional.</p>
+                            <button onclick="showMockDownload('Ringkasan RKA')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Struktur</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Profil Instansi & Pejabat</h4>
+                            <p class="text-xs text-slate-500 mt-1">Visi, misi, SOTK (Struktur Organisasi), tugas dan fungsi, serta profil ringkas pimpinan.</p>
+                            <button onclick="showMockDownload('Proil Badan publik PPID')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded"></span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Pengadaan Barang dan Jasa (PBJ)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Rencana Umum Pengadaan (RUP) dan ringkasan pelaksanaan lelang/tender.</p>
+                            <button onclick="showMockDownload('Pengadaan Barjas')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Setiap Saat -->
+                <div id="content-setiap-saat" class="tab-content hidden">
+                    <h3 class="font-bold text-lg mb-4 text-blue-900 flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-blue-600"></i> Informasi Publik yang Disediakan Setiap Saat
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Organisasi</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Daftar Informasi Publik (DIP) PPID</h4>
+                            <p class="text-xs text-slate-500 mt-1">Katalog daftar arsip dan informasi terintegrasi.</p>
+                            <button onclick="showMockDownload('Daftar Informasi Publik')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded">Regulasi</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Hasil Penelitian & Dokumen Keputusan</h4>
+                            <p class="text-xs text-slate-500 mt-1">Kumpulan Surat Keputusan dan regulasi teknis lembaga.</p>
+                            <button onclick="showMockDownload('Dokumen Keputusan Resmi')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Keuangan</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Hasil Survei Kepuasan Masyarakat (SKM)</h4>
+                            <p class="text-xs text-slate-500 mt-1">Laporan evaluasi berkala mengenai indeks kepuasan publik terhadap layanan instansi.</p>
+                            <button onclick="showMockDownload('Survei Kepuasan Masyarakat')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Keuangan</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">SOP Pelayanan Publik</h4>
+                            <p class="text-xs text-slate-500 mt-1">Langkah demi langkah formal beserta estimasi waktu pemrosesan dokumen/layanan.</p>
+                            <button onclick="showMockDownload('SOP Pelayanan Publik')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                        <div class="p-4 border border-slate-200 rounded-lg hover:border-blue-300 transition">
+                            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">Keuangan</span>
+                            <h4 class="font-semibold text-slate-800 mt-2">Laporan Akuntabilitas Kinerja Instansi Pemerintah (LAKIP / SAKIP):</h4>
+                            <p class="text-xs text-slate-500 mt-1">Dokumen perencanaan program dan alokasi anggaran tahunan.</p>
+                            <button onclick="showMockDownload('Program Keuangan')" class="mt-3 text-xs bg-blue-600 hover:bg-blue-700 text-white font-medium px-3 py-1.5 rounded flex items-center gap-1">
+                                <i class="fa-solid fa-download"></i> Unduh Dokumen
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dikecualikan -->
+                <div id="content-dikecualikan" class="tab-content hidden">
+                    <h3 class="font-bold text-lg mb-4 text-red-900 flex items-center gap-2">
+                        <i class="fa-solid fa-lock text-red-600"></i> Daftar Informasi yang Dikecualikan
+                    </h3>
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-4 mb-4 text-xs text-red-800">
+                        <i class="fa-solid fa-triangle-exclamation mr-1"></i> Informasi yang tidak dapat dibuka untuk umum berdasarkan pengujian konsekuensi (UU No. 14 Tahun 2008 Pasal 17).
+                    </div>
+                    <ul class="divide-y divide-slate-200 text-sm text-slate-700">
+                        <li class="py-3 flex justify-between items-center">
+                            <div>
+                                <span class="font-medium">Rahasia Pribadi / Data Personel Pegawai</span>
+                                <p class="text-xs text-slate-500">Rekam medis, finansial pribadi, dan data riwayat keluarga.</p>
+                            </div>
+                            <span class="text-xs bg-red-100 text-red-700 px-2.5 py-1 rounded-full font-medium">Tetap Rahasia</span>
+                        </li>
+                        <li class="py-3 flex justify-between items-center">
+                            <div>
+                                <span class="font-medium">Dokumen Proses Penegakan Hukum</span>
+                                <p class="text-xs text-slate-500">Berkas penyelidikan dan penyidikan yang sedang berlangsung.</p>
+                            </div>
+                            <span class="text-xs bg-red-100 text-red-700 px-2.5 py-1 rounded-full font-medium">Tetap Rahasia</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Layanan Online (Permohonan & Keberatan) -->
+        <section id="layanan-online" class="scroll-mt-20">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Layanan Layanan Online</h2>
+                <p class="text-slate-600 text-sm mt-1">Ajukan permohonan informasi atau pengajuan keberatan secara mandiri</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Form Permohonan Informasi -->
+                <div class="bg-white rounded-xl shadow-md border border-slate-100 p-6 md:p-8">
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b">
+                        <div class="bg-blue-100 text-blue-700 p-3 rounded-lg text-xl">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Permohonan Informasi Online</h3>
+                            <p class="text-xs text-slate-500">Isi formulir untuk meminta dokumen/informasi</p>
+                        </div>
+                    </div>
+                    <form id="form-permohonan" onsubmit="handleFormSubmit(event, 'Permohonan Informasi')">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Lengkap Pemohon *</label>
+                                <input type="text" required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="Sesuai KTP">
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">No. KTP/NIK *</label>
+                                    <input type="number" required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="16 digit NIK">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">No. WhatsApp/HP *</label>
+                                    <input type="tel" required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="0812xxxx">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Rincian Informasi Yang Dibutuhkan *</label>
+                                <textarea required rows="3" class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="Jelaskan spesifik dokumen yang diminta..."></textarea>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Tujuan Penggunaan Informasi *</label>
+                                <textarea required rows="2" class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-blue-500 focus:outline-none" placeholder="Contoh: Untuk penelitian akademis/skripsi"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg shadow transition">
+                                Kirim Permohonan Informasi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Form Pengajuan Keberatan -->
+                <div class="bg-white rounded-xl shadow-md border border-slate-100 p-6 md:p-8">
+                    <div class="flex items-center gap-3 mb-6 pb-4 border-b">
+                        <div class="bg-amber-100 text-amber-700 p-3 rounded-lg text-xl">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">Pengajuan Keberatan Online</h3>
+                            <p class="text-xs text-slate-500">Ajukan keberatan jika permohonan ditolak/tidak ditanggapi</p>
+                        </div>
+                    </div>
+                    <form id="form-keberatan" onsubmit="handleFormSubmit(event, 'Pengajuan Keberatan')">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Nomor Registrasi Permohonan *</label>
+                                <input type="text" required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Contoh: REG-PPID-2026-001">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Nama Pemohon / Kuasa *</label>
+                                <input type="text" required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Nama Pemohon">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Alasan Keberatan *</label>
+                                <select required class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+                                    <option value="">-- Pilih Alasan Keberatan --</option>
+                                    <option>Permohonan Informasi Ditolak</option>
+                                    <option>Informasi Berkala Tidak Disediakan</option>
+                                    <option>Permohonan Tidak Ditanggapi Tepat Waktu</option>
+                                    <option>Biaya Yang Dikenakan Tidak Wajar</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Penjelasan Alasan Keberatan *</label>
+                                <textarea required rows="3" class="w-full text-sm border border-slate-300 rounded-lg p-2.5 focus:ring-2 focus:ring-amber-500 focus:outline-none" placeholder="Detail tanggapan atau keberatan Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg shadow transition">
+                                Kirim Pengajuan Keberatan
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Profil & Petugas Layanan & Jam Operasional -->
+        <section id="profil" class="scroll-mt-20">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Profil & Petugas Layanan</h2>
+                <p class="text-slate-600 text-sm mt-1">Tim Pengelola dan Jam Layanan PPID</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Cards Petugas (2 Cols) -->
+                <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+                    <!-- Petugas 1 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Yayu Ekapratiwi, S.Sos</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Atasan PPID Pembantu</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Kepala Dinas Instalasi</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>ekapratiwiyayu@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0821-4016-5797</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Petugas 2 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Sajiran, S.Pd</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">PPID Pembantu</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Sekretaris Kecamatan </p>
+                                <p><i class="fa-solid fa-envelope w-4"></i> sajiran0315@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i> 0822-5230-7592</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Petugas 3 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Tono Sutrisno, S.Pd</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Bidang Pelayanan Informasi, dan Pendelolaan data Dan Dokumentasi</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Kasubag Umum</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i></p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0812-5559-7449</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Petugas 4 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Muhammad Rofi'i, S.Sos</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Admin Pembantu PPID</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Penata Layanan Operasional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i></p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0853-4967-5876</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Petugas 5 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Laily Ismai ramadhani, S.Psi</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Admin Pembantu PPID</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Penelaah Teknis Kebijakan</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>lailyismai@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0878-0002-1126</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Petugas 6 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Walidatyul Ulpa</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Petugas Meja Inormasi Pembantu PPid</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Operator Layanan Opersional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>abeldea1357@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0813-2910-4046</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Petugas 7 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Mirnawaty</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">Petugas Meja Inormasi Pembantu PPiD</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Operator Layanan Opersional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>nata21nara13@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0812-1218-1117</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Petugas 8 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Misran, S.S</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">admin Pembantu PPID</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Penata Layanan Opersional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>republiksastra81@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0813-4899-0481</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Petugas 9 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Jumadi, ST</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">admin Pembantu PPID</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Penata Layanan Opersional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>jumadist090@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0813-5061-8467</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Petugas 10 -->
+                    <div class="bg-white rounded-xl shadow-md border border-slate-100 p-5 flex items-start space-x-4">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center text-blue-600 text-2xl font-bold flex-shrink-0">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">Indah Rahayu, S.E</h4>
+                            <p class="text-xs text-blue-600 font-semibold mb-2">admin Pembantu PPID</p>
+                            <div class="text-xs text-slate-600 space-y-1">
+                                <p><i class="fa-solid fa-briefcase w-4"></i> Penata Layanan Opersional</p>
+                                <p><i class="fa-solid fa-envelope w-4"></i>indahrahayu05021997@gmail.com</p>
+                                <p><i class="fa-solid fa-phone w-4"></i>0815-4553-2364</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jam Pelayanan (1 Col) -->
+                <div class="bg-gradient-to-br from-blue-900 to-slate-900 text-white rounded-xl shadow-md p-6">
+                    <h3 class="font-bold text-lg border-b border-blue-700 pb-3 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-clock text-amber-400"></i> Hari & Jam Pelayanan
+                    </h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-300">Senin - Kamis</span>
+                            <span class="font-semibold bg-blue-800 px-2.5 py-1 rounded">07.30 - 16.00 WITA</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-300">Jumat</span>
+                            <span class="font-semibold bg-blue-800 px-2.5 py-1 rounded">07.30 - 16.00 WITA</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-300">Sabtu - Minggu</span>
+                            <span class="text-xs bg-red-900/60 text-red-200 px-2.5 py-1 rounded">Libur / Tutup</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-4 border-t border-blue-800/80 text-xs text-blue-200">
+                        <i class="fa-solid fa-location-dot mr-1"></i>  Kantor Kecamatan Babulu,Jln Provinsi Km.47 Desa Babulu Darat Kecanatan Babulu Kode post. 76285 Gedung Pelayanan Publik Lt. 1
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: SOP & Dasar Hukum -->
+        <section id="prosedur" class="scroll-mt-20">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900">SOP & Dasar Hukum PPID</h2>
+                <p class="text-slate-600 text-sm mt-1">Landasan yuridis dan Standard Operating Procedure pelayanan</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Dasar Hukum -->
+                <div class="bg-white rounded-xl shadow-md border border-slate-100 p-6">
+                    <h3 class="font-bold text-lg text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-gavel text-blue-600"></i> Dasar Hukum PPID
+                    </h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="p-3 bg-slate-50 rounded-lg border-l-4 border-blue-600">
+                            <span class="font-semibold block text-slate-900">UU No. 14 Tahun 2008</span>
+                            <span class="text-xs text-slate-600">menjamin hak publik atas informasi dan mewajibkan pembentukan PPID. Informasi dibagi menjadi Berkala, Serta-Merta, Setiap Saat, dan Dikecualikan. Permohonan direspon 10+7 hari kerja, serta menyediakan alur keberatan hingga sengketa ke Komisi Informasi.</span>
+                        </li>
+                        <li class="p-3 bg-slate-50 rounded-lg border-l-4 border-blue-600">
+                            <span class="font-semibold block text-slate-900">Perki No. 1 Tahun 2021</span>
+                            <span class="text-xs text-slate-600">mengatur Standar Layanan Informasi Publik berbasis digital bagi Badan Publik. Aturan ini memperketat uji konsekuensi informasi dikecualikan, serta menegaskan batas tanggapan permohonan 10+7 hari kerja dan penyelesaian keberatan 30 hari kerja.</span>
+                        </li>
+                        <li class="p-3 bg-slate-50 rounded-lg border-l-4 border-blue-600">
+                            <span class="font-semibold block text-slate-900">Permendagri No. 3 Tahun 2017</span>
+                            <span class="text-xs text-slate-600">mewajibkan Pemda membentuk PPID Utama dan Pelaksana untuk mengelola layanan informasi publik. Informasi wajib direspon maksimal 10+7 hari kerja, dikelompokkan dalam DIP (Berkala, Serta-Merta, Setiap Saat, Dikecualikan), serta menyediakan alur keberatan kepada Atasan PPID hingga 30 hari kerja.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- SOP Pelayanan -->
+                <div class="bg-white rounded-xl shadow-md border border-slate-100 p-6">
+                    <h3 class="font-bold text-lg text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-diagram-project text-blue-600"></i> Alur & SOP Pelayanan
+                    </h3>
+                    <div class="space-y-4 text-xs">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-800">Pengajuan Permohonan</h4>
+                                <p class="text-slate-600">Pemohon mengisi formulir permohonan (offline di meja layanan atau online via web/aplikasi) dengan melampirkan identitas diri (KTP untuk perorangan, Akta/SK Organisasi untuk badan hukum).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-800">Verifikasi & Registrasi</h4>
+                                <p class="text-slate-600"> Petugas memeriksa kelengkapan berkas permohonan:</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-800">Pemrosesan & Koordinasi</h4>
+                                <p class="text-slate-600">PPID melakukan pemeriksaan status informasi pada Bidang/Unit terkait.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0">4</div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-800">Pemberitahuan Tertulis</h4>
+                                <p class="text-slate-600">Dalam jangka waktu maksimal 10 hari kerja (dapat diperpanjang 7 hari kerja dengan alasan tertulis), PPID memberikan Jawaban Pemberitahuan Tertulis</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0">5</div>
+                            <div>
+                                <h4 class="font-bold text-sm text-slate-800">Penyerahan Informasi:</h4>
+                                <p class="text-slate-600">Pemohon menerima dokumen/informasi publik yang diminta sesuai media yang disepakati (softcopy/hardcopy).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white mt-12 py-8 border-t border-slate-800">
+        <div class="container mx-auto px-4 text-center text-xs text-slate-400 space-y-2">
+            <p class="font-medium text-slate-300">Portal Layanan Resmi PPID (Pejabat Pengelola Informasi dan Dokumentasi)</p>
+            <p>© 2026 Hak Cipta Dilindungi Undang-Undang.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Popup Alert Custom -->
+    <div id="modal-alert" class="fixed inset-0 bg-slate-900/50 modal-blur hidden items-center justify-center z-50 p-4">
+        <div class="bg-white rounded-xl max-w-md w-full p-6 text-center shadow-2xl">
+            <div id="modal-icon" class="text-5xl text-emerald-500 mb-3">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 id="modal-title" class="text-xl font-bold text-slate-900 mb-2">Berhasil!</h3>
+            <p id="modal-message" class="text-sm text-slate-600 mb-6">Formulir Anda telah berhasil terkirim.</p>
+            <button onclick="closeModal()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-lg shadow transition">
+                Tutup
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript Interaktif -->
+    <script>
+        // Toggle Menu Mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tab Switching untuk Informasi Publik
+        function switchTab(tabName) {
+            // Reset active styles
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('text-slate-500');
+            });
+            
+            // Hide all tab content
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+                content.classList.remove('block');
+            });
+
+            // Activate current tab
+            const activeTab = document.getElementById(`tab-${tabName}`);
+            const activeContent = document.getElementById(`content-${tabName}`);
+
+            if (activeTab && activeContent) {
+                activeTab.classList.add('tab-active');
+                activeTab.classList.remove('text-slate-500');
+                activeContent.classList.remove('hidden');
+                activeContent.classList.add('block');
+            }
+        }
+
+        // Handle Submit Form
+        function handleFormSubmit(event, typeName) {
+            event.preventDefault();
+            const randomRegNo = 'REG-' + Math.floor(100000 + Math.random() * 900000);
+            
+            showModal(
+                `Berhasil Dikirim!`,
+                `Terima kasih. Pengajuan <strong>${typeName}</strong> Anda telah diterima dengan Nomor Registrasi: <br><span class="font-mono bg-slate-100 px-2 py-1 font-bold text-blue-600 rounded inline-block mt-2">${randomRegNo}</span>`
+            );
+            
+            event.target.reset();
+        }
+
+        // Show Download Simulation
+        function showMockDownload(docName) {
+            showModal(
+                'Mengunduh Dokumen',
+                `Simulasi unduhan berkas: <strong>${docName}.pdf</strong> berhasil dimulai.`
+            );
+        }
+
+        // Modal Handler
+        function showModal(title, message) {
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-message').innerHTML = message;
+            const modal = document.getElementById('modal-alert');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('modal-alert');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan Kemasyarakatan & Sosial - Kecamatan Babulu</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CSS TAMBAHAN UNTUK EFEK VISUAL -->
+    <style>
+        .modal-transition {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        .bg-pattern {
+            background-image: radial-gradient(#2563eb 0.75px, transparent 0.75px), radial-gradient(#2563eb 0.75px, #f8fafc 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-pattern min-h-screen antialiased py-12">
+
+    <!-- KONTTAINER UTAMA KARTU LAYANAN -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- HEADER BAGIAN DENGAN TEMA BIRU PEMERINTAHAN -->
+        <div class="relative bg-gradient-to-r from-brand-900 via-brand-800 to-brand-700 rounded-3xl p-8 sm:p-10 text-white shadow-xl mb-10 overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-blue-600/30 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 text-center max-w-2xl mx-auto">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-blue-200 text-xs font-bold uppercase tracking-wider mb-3 border border-white/10">
+                    <i class="fa-solid fa-people-roof"></i> Kecamatan Babulu
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">
+                    Pelayanan Kemasyarakatan, Sosial &amp; Administrasi Warga
+                </h2>
+                <p class="text-blue-100/90 text-sm leading-relaxed">
+                    Pusat layanan langsung untuk urusan pribadi warga, surat keterangan sosial, izin kegiatan kemasyarakatan/keagamaan, hingga pengaduan publik.
+                </p>
+            </div>
+        </div>
+
+        <!-- GRID KARTU LAYANAN (8 LAYANAN) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- 1. Surat Keterangan Dispensasi Nikah -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-ring"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">4 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Keterangan Dispensasi Nikah</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pengantar dan rekomendasi dispensasi batas usia atau persyaratan pernikahan dari kecamatan.</p>
+                </div>
+                <button type="button" onclick="openModal('nikah')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 2. Surat Rekomendasi Kegiatan Masyarakat -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Kegiatan Masyarakat</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Perizinan atau rekomendasi penyelenggaraan kegiatan sosial dan keramaian di umum.</p>
+                </div>
+                <button type="button" onclick="openModal('kegiatan')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 3. Surat Rekomendasi Kegiatan Keagamaan -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-mosque"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Kegiatan Keagamaan</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Rekomendasi pelaksanaan kegiatan hari besar keagamaan atau pengajian umum.</p>
+                </div>
+                <button type="button" onclick="openModal('keagamaan')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 4. Registrasi Surat Keterangan Belum Pernah Menikah -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Registrasi Ket. Belum Pernah Menikah</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pencatatan dan legalisasi surat keterangan status lajang/belum pernah menikah untuk keperluan administrasi.</p>
+                </div>
+                <button type="button" onclick="openModal('lajang')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 5. Registrasi Surat Keterangan Tidak Mampu (SKTM) -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Registrasi SKTM (Tidak Mampu)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pengesahan surat keterangan kurang mampu untuk keperluan sekolah, berobat, atau bantuan sosial.</p>
+                </div>
+                <button type="button" onclick="openModal('sktm')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 6. Registrasi Surat Keterangan Domisili -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Registrasi Surat Keterangan Domisili</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pencatatan surat keterangan tempat tinggal tetap bagi warga penduduk atau badan usaha.</p>
+                </div>
+                <button type="button" onclick="openModal('domisili')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 7. Pelayanan Konsultasi dan Pengaduan Pelayanan Publik -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">2 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Konsultasi &amp; Pengaduan Publik</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Layanan tempat warga menyampaikan saran, konsultasi administrasi, atau pengaduan pelayanan.</p>
+                </div>
+                <button type="button" onclick="openModal('aduan')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- 8. Registrasi Surat Kepengurusan Pensiun ASN -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-blue-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-user-clock"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">4 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Registrasi Kepengurusan Pensiun ASN</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pengurusan berkas dan verifikasi surat pensiun bagi pegawai ASN (PNS / TNI / POLRI).</p>
+                </div>
+                <button type="button" onclick="openModal('pensiun')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- STRUKTUR MODAL POP-UP -->
+    <div id="serviceModal" class="fixed inset-0 z-50 flex items-center justify-center bg-gray-900/60 backdrop-blur-xs opacity-0 pointer-events-none modal-transition">
+        <div class="bg-white rounded-3xl max-w-lg w-full mx-4 p-6 sm:p-8 shadow-2xl transform scale-95 modal-transition relative border border-blue-50">
+            
+            <!-- Tombol Tutup (X) -->
+            <button type="button" onclick="closeModal()" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-gray-100 hover:bg-red-100 hover:text-red-600 text-gray-600 flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Header Modal -->
+            <div class="flex items-center gap-4 mb-6">
+                <div id="modalIconContainer" class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl shrink-0 bg-brand-50 text-brand-600 border border-brand-100">
+                    <!-- Icon diisi via JS -->
+                </div>
+                <div>
+                    <span class="text-xs font-bold text-brand-600 uppercase tracking-wider">Persyaratan Layanan</span>
+                    <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold text-gray-900 leading-tight mt-0.5">
+                        <!-- Judul diisi via JS -->
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Daftar Persyaratan -->
+            <div class="mb-8">
+                <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Berkas yang Harus Dilengkapi:</p>
+                <ul id="modalRequirementsList" class="space-y-2.5">
+                    <!-- List syarat diisi via JS -->
+                </ul>
+            </div>
+
+            <!-- Tombol Tutup Di Bawah -->
+            <button type="button" onclick="closeModal()" class="w-full py-3.5 bg-brand-600 hover:bg-brand-700 text-white rounded-2xl font-bold transition text-sm shadow-lg shadow-brand-600/30 cursor-pointer">
+                Tutup &amp; Mengerti
+            </button>
+        </div>
+    </div>
+
+    <!-- SCRIPT JAVASCRIPT LENGKAP -->
+    <script>
+        const layananModalData = {
+            nikah: {
+                title: "Surat Keterangan Dispensasi Nikah",
+                icon: "fa-ring",
+                requirements: [
+                    "Surat Pengantar dari Desa / Kelurahan",
+                    "Surat Penolakan Kehendak Nikah dari KUA (jika diperlukan)",
+                    "Fotocopy KTP dan Kartu Keluarga (KK) Pemohon serta Orang Tua",
+                    "Akta Kelahiran atau Ijazah terakhir calon mempelai"
+                ]
+            },
+            kegiatan: {
+                title: "Surat Rekomendasi Kegiatan Masyarakat",
+                icon: "fa-bullhorn",
+                requirements: [
+                    "Surat Permohonan izin dari Panitia Pelaksana / RT/RW",
+                    "Proposal singkat rencana kegiatan dan susunan panitia",
+                    "Surat Pernyataan Menjaga Ketertiban & Keamanan Umum"
+                ]
+            },
+            keagamaan: {
+                title: "Surat Rekomendasi Kegiatan Keagamaan",
+                icon: "fa-mosque",
+                requirements: [
+                    "Surat Pengantar dari Pengurus Rumah Ibadah / Panitia",
+                    "Proposal atau Rencana Kegiatan Keagamaan",
+                    "Daftar perkiraan jemaah atau warga yang hadir"
+                ]
+            },
+            lajang: {
+                title: "Registrasi Ket. Belum Pernah Menikah",
+                icon: "fa-user-check",
+                requirements: [
+                    "Surat Pengantar Keterangan dari Kepala Desa",
+                    "Surat Pernyataan Belum Pernah Menikah bermaterai diketahui saksi",
+                    "Fotocopy KTP dan Kartu Keluarga (KK)"
+                ]
+            },
+            sktm: {
+                title: "Registrasi Surat Keterangan Tidak Mampu (SKTM)",
+                icon: "fa-file-lines",
+                requirements: [
+                    "Surat Pengantar dan Rekomendasi dari RT/RW serta Desa",
+                    "Fotocopy KTP dan Kartu Keluarga (KK) pemohon",
+                    "Surat Pernyataan Tidak Mampu bermaterai diketahui Kepala Desa"
+                ]
+            },
+            domisili: {
+                title: "Registrasi Surat Keterangan Domisili",
+                icon: "fa-house-chimney",
+                requirements: [
+                    "Surat Pengantar RT/RW dan Kelurahan/Desa asal",
+                    "Fotocopy KTP dan Kartu Keluarga (KK)",
+                    "Bukti kepemilikan atau kontrak tempat tinggal di wilayah Babulu"
+                ]
+            },
+            aduan: {
+                title: "Pelayanan Konsultasi & Pengaduan Publik",
+                icon: "fa-headset",
+                requirements: [
+                    "Identitas Pengadu (KTP / Kartu Identitas yang sah)",
+                    "Uraian jelas permasalahan atau materi konsultasi yang ingin disampaikan",
+                    "Dokumen pendukung terkait aduan (jika ada)"
+                ]
+            },
+            pensiun: {
+                title: "Registrasi Kepengurusan Pensiun ASN",
+                icon: "fa-user-clock",
+                requirements: [
+                    "Surat Pengantar Instansi / Desa",
+                    "Surat Keputusan (SK) Calon Pegawai Negeri / SK Terakhir",
+                    "Fotocopy Kartu Pegawai (Karpeg) dan Taspen",
+                    "Formulir Data Perorangan Calon Pensiun (DPCP)"
+                ]
+            }
+        };
+
+        function openModal(serviceKey) {
+            const data = layananModalData[serviceKey];
+            if (!data) return;
+
+            document.getElementById('modalTitle').innerText = data.title;
+            
+            const iconContainer = document.getElementById('modalIconContainer');
+            iconContainer.innerHTML = `<i class="fa-solid ${data.icon}"></i>`;
+
+            const listEl = document.getElementById('modalRequirementsList');
+            listEl.innerHTML = '';
+            data.requirements.forEach(req => {
+                const li = document.createElement('li');
+                li.className = 'flex items-start gap-3 text-sm text-gray-700 bg-slate-50 p-3 rounded-xl border border-gray-100';
+                li.innerHTML = `<i class="fa-solid fa-circle-check text-brand-600 mt-1 shrink-0"></i><span>${req}</span>`;
+                listEl.appendChild(li);
+            });
+
+            const modal = document.getElementById('serviceModal');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modal.querySelector('.transform').classList.remove('scale-95');
+            modal.querySelector('.transform').classList.add('scale-100');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('serviceModal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modal.querySelector('.transform').classList.remove('scale-100');
+            modal.querySelector('.transform').classList.add('scale-95');
+        }
+
+        document.getElementById('serviceModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

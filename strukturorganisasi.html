@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Organisasi - Kecamatan Babulu</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CUSTOM CSS TAMBAHAN UNTUK STRUKTUR ORGANISASI -->
+    <style>
+        /* Efek melayang halus saat kursor diarahkan ke kartu */
+        .org-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .org-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px -10px rgba(37, 99, 235, 0.15);
+            border-color: rgba(37, 99, 235, 0.4);
+        }
+
+        /* Styling khusus untuk garis pohon organisasi di layar besar */
+        @media (min-width: 1024px) {
+            .org-tree-line-horizontal {
+                width: 85.7143%;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-slate-50 antialiased">
+
+    <!-- NAVBAR ATAS -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+               <div class="org-card w-28 bg-blue-600 text-white rounded-2xl p-3 shadow-md text-center mx-auto">
+  <img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQam6q4weQz7-HT1-ZI9U2z_SMQ36FgQ-z9s32_88NmTQ&s"
+    alt="Logo"
+    class="w-12 h-12 rounded-full object-cover mx-auto border-2 border-white shadow-sm"
+  />
+</div>
+                <div>
+                    <h1 class="font-extrabold text-gray-900 text-base sm:text-lg leading-tight">Kecamatan Babulu</h1>
+                    <p class="text-xs text-gray-500 font-medium">Kabupaten Penajam Paser Utara</p>
+                </div>
+            </div>
+            <nav class="flex items-center gap-6 text-sm font-semibold text-gray-700">
+            </nav>
+        </div>
+    </header>
+
+    <!-- UTAMA: STRUKTUR ORGANISASI -->
+    <main class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <section id="struktur" class="scroll-mt-24">
+            
+            <div id="bagan-struktur-organisasi" class="bg-white border border-gray-200/80 rounded-3xl p-6 sm:p-10 shadow-lg shadow-slate-200/50 mb-16 overflow-hidden">
+                <h3 class="text-xl md:text-2xl font-extrabold text-gray-900 mb-8 text-center tracking-tight">
+                    Struktur Organisasi Kantor Kecamatan Babulu
+                </h3>
+
+                <div class="flex flex-col items-center">
+                    <!-- LEVEL 1: CAMAT -->
+                    <div class="org-card w-64 bg-blue-600 text-white rounded-2xl p-4 shadow-md text-center">
+                      <img
+                        src="https://helloborneo.com/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-08-at-14.19.25.jpeg"
+                        alt="Foto Camat"
+                        class="w-16 h-16 rounded-full object-cover mx-auto mb-2.5 border-2 border-white shadow-sm"
+                      />
+                      <p class="text-xs uppercase tracking-wider text-blue-100 font-semibold">Camat</p>
+                      <h4 class="font-bold text-base mt-0.5">Yayu Ekapratiwi, S.Sos</h4>
+                    </div>
+
+                    <!-- GARIS PENGHUBUNG KE SEKRETARIS -->
+                    <div class="w-0.5 h-8 bg-gray-400"></div>
+
+                    <!-- LEVEL 2: SEKRETARIS -->
+                    <div class="org-card w-64 bg-white border-2 border-blue-600 rounded-2xl p-4 shadow-sm text-center">
+                      <img
+                        src="https://scontent.fbpn2-1.fna.fbcdn.net/v/t1.6435-9/69669680_933191343690055_3420929034513547264_n.jpg?stp=c0.166.1511.1511a_dst-jpg_tt6&cstp=mx1511x1511&ctp=s565x565&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=pfWCBRhWnpoQ7kNvwGrrKM_&_nc_oc=AdqNkm5gdzD7mZR2msy2IkQk-xNX5TEnaHW4ytsLQ9JyeLZnYeoucMasDxhY6OqEoqE&_nc_zt=23&_nc_ht=scontent.fbpn2-1.fna&_nc_gid=B6LLeljiz_v58ZjDrefJTg&_nc_ss=7b289&oh=00_AQTlP0RiTKcmDxp_WidjrweWgyJNjWPInn50SKKbmw1szQ&oe=6B136FC8"
+                        alt="Foto Sekretaris Kecamatan"
+                        class="w-16 h-16 rounded-full object-cover mx-auto mb-2.5 border border-gray-300 shadow-sm"
+                      />
+                      <p class="text-xs uppercase tracking-wider text-blue-700 font-semibold">Sekretaris Kecamatan</p>
+                      <h4 class="font-bold text-base text-gray-900 mt-0.5">Sajiran, S.Pd</h4>
+                    </div>
+
+                    <!-- GARIS TURUN DARI SEKRETARIS KE GARIS CABANG -->
+                    <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+
+                    <!-- GARIS HORIZONTAL PENGHUBUNG 7 BAGIAN (DESKTOP) -->
+                    <div class="hidden lg:block org-tree-line-horizontal h-0.5 bg-gray-400"></div>
+
+                    <!-- LEVEL 3: 7 BAGIAN + ALUR STAF KE BAWAH -->
+                    <div class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-4 mt-4 lg:mt-0 items-start">
+
+                      <!-- 1. KEUANGAN -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/HfWy1PmD/Whats-App-Image-2026-11-05-at-14-58-51.jpg"
+                            alt="Foto Rusmiasih"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-emerald-50 text-emerald-700 rounded-full mb-1">
+                            Keuangan
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Rusmiasih, S.E</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasubbag Keuangan Dan Pemograman</p>
+                        </div>
+
+                        <!-- Panah ke Staf 1 -->
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <!-- Staf 1 -->
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-keuangan-1.jpg"
+                            alt="Staf Keuangan 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+
+                        <!-- Garis ke Staf 2 -->
+                        <div class="w-0.5 h-4 bg-gray-400"></div>
+
+                        <!-- Staf 2 -->
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-keuangan-2.jpg"
+                            alt="Staf Keuangan 2"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 2</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 2. UMUM -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/21S9zC1s/Whats-App-Image-2026-11-06-at-14-00-01.jpg"
+                            alt="Foto Tono Sutrisno"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-blue-50 text-blue-700 rounded-full mb-1">
+                            Umum
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Tono Sutrisno, S.Pd</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasubbag Umum dan Kepegawaian</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-umum-1.jpg"
+                            alt="Staf Umum 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+
+                        <div class="w-0.5 h-4 bg-gray-400"></div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-umum-2.jpg"
+                            alt="Staf Umum 2"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 2</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 3. TRANTIB -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/HDNKG6Wn/Whats-App-Image-2026-11-05-at-15-35-32.jpg"
+                            alt="Foto Irmawaty"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-indigo-50 text-indigo-700 rounded-full mb-1">
+                            Trantib
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Irmawaty, S.E</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasi Trantib</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-trantib-1.jpg"
+                            alt="Staf Trantib 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 4. PPSDA -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/tPhb11Kt/Whats-App-Image-2026-11-05-at-14-58-45.jpg"
+                            alt="Foto Juhri"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-cyan-50 text-cyan-700 rounded-full mb-1">
+                            PPSDA
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Juhri, S.Pd.. SD</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasi PPSDA</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-ppsda-1.jpg"
+                            alt="Staf PPSDA 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 5. PMD -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/Y7JS10RQ/Whats-App-Image-2026-11-05-at-14-58-46.jpg"
+                            alt="Foto Harliansyah"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-amber-50 text-amber-700 rounded-full mb-1">
+                            PMD
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Harliansyah, S.Pd</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasi PMD</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-pmd-1.jpg"
+                            alt="Staf PMD 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 6. KASI PEMERINTAHAN -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/q3ph4ch7/Whats-App-Image-2026-11-05-at-14-58-44.jpg"
+                            alt="Foto Suja'i"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-purple-50 text-purple-700 rounded-full mb-1">
+                            Pemerintahan
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Suja'i, S.Sos</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasi Pemerintahan</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-pemerintahan-1.jpg"
+                            alt="Staf Pemerintahan 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                      <!-- 7. PELAYANAN UMUM -->
+                      <div class="flex flex-col items-center">
+                        <div class="hidden lg:block w-0.5 h-7 bg-gray-400"></div>
+                        <div class="org-card w-full bg-white border border-gray-200 rounded-2xl p-3 shadow-sm text-center">
+                          <img
+                            src="https://i.ibb.co.com/FkWTrsnL/Whats-App-Image-2026-11-05-at-15-42-46.jpg"
+                            alt="Foto Pelayanan Umum"
+                            class="w-14 h-14 rounded-full object-cover mx-auto mb-2 border border-gray-300"
+                          />
+                          <span class="inline-block px-2.5 py-0.5 text-[10px] font-bold bg-rose-50 text-rose-700 rounded-full mb-1">
+                            Pelayanan Umum
+                          </span>
+                          <p class="font-bold text-xs text-gray-900">Supo Indrijo</p>
+                          <p class="text-[11px] text-gray-500 mt-0.5 leading-snug">Kasi Pelayanan Umum</p>
+                        </div>
+
+                        <div class="flex flex-col items-center">
+                          <div class="w-0.5 h-5 bg-gray-400"></div>
+                          <span class="text-[10px] leading-none text-gray-500 -mt-1">▼</span>
+                        </div>
+
+                        <div class="org-card w-full bg-slate-50 border border-gray-200 rounded-xl p-2.5 text-center">
+                          <img
+                            src="foto-staf-pelayanan-1.jpg"
+                            alt="Staf Pelayanan 1"
+                            class="w-10 h-10 rounded-full object-cover mx-auto border border-gray-300 mb-1"
+                          />
+                          <p class="text-[11px] font-bold text-gray-800">Nama Staf 1</p>
+                          <p class="text-[10px] text-gray-500">Staf</p>
+                        </div>
+                      </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>

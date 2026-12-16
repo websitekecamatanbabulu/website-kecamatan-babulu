@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan Administrasi Pemerintahan & Desa - Kecamatan Babulu</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CSS TAMBAHAN UNTUK EFEK VISUAL -->
+    <style>
+        .modal-transition {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        /* Pola latar belakang halus bertema pemerintahan */
+        .bg-pattern {
+            background-image: radial-gradient(#2563eb 0.75px, transparent 0.75px), radial-gradient(#2563eb 0.75px, #f8fafc 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-pattern min-h-screen antialiased py-12">
+
+    <!-- KONTTAINER UTAMA KARTU LAYANAN -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- HEADER BAGIAN DENGAN TEMA BIRU PEMERINTAHAN -->
+        <div class="relative bg-gradient-to-r from-brand-900 via-brand-800 to-brand-700 rounded-3xl p-8 sm:p-10 text-white shadow-xl mb-10 overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-60 h-60 bg-blue-600/30 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 text-center max-w-2xl mx-auto">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-blue-200 text-xs font-bold uppercase tracking-wider mb-3 border border-white/10">
+                    <i class="fa-solid fa-landmark"></i> Kecamatan Babulu
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">
+                    Pelayanan Administrasi Pemerintahan &amp; Desa
+                </h2>
+                <p class="text-blue-100/90 text-sm leading-relaxed">
+                    Pusat layanan resmi pengajuan surat rekomendasi, perizinan, dan administrasi kewilayahan tingkat kecamatan secara transparan dan terstruktur.
+                </p>
+            </div>
+        </div>
+
+        <!-- GRID KARTU LAYANAN -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- Card 1: Pengesahan Kepala Desa -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <!-- Aksen Garis Biru di Atas Kartu saat Hover -->
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Pengesahan Kepala Desa</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Rekomendasi resmi untuk pengesahan Kepala Desa terpilih di wilayah kecamatan.</p>
+                </div>
+                <button type="button" onclick="openModal('kades')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 2: Peresmian BPD -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Peresmian BPD</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pengajuan rekomendasi peresmian anggota Badan Permusyawaratan Desa (BPD).</p>
+                </div>
+                <button type="button" onclick="openModal('bpd')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 3: Pengangkatan Perangkat Desa -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Rekomendasi Pengangkatan Perangkat Desa</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Surat rekomendasi pengangkatan dan penetapan perangkat desa baru.</p>
+                </div>
+                <button type="button" onclick="openModal('perangkat')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 4: Persetujuan Pilkades -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-check-to-slot"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Rekomendasi Persetujuan Pilkades</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Persetujuan mengikuti Pilkades bagi perangkat desa dan staf desa yang mencalonkan diri.</p>
+                </div>
+                <button type="button" onclick="openModal('pilkades')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 5: Bantuan Sosial (BANSOS) -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-hand-holding-hand"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Bantuan Sosial (BANSOS)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Rekomendasi pengajuan proposal bantuan sosial bagi kelompok atau warga kurang mampu.</p>
+                </div>
+                <button type="button" onclick="openModal('bansos')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 6: Pencairan ADD -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">4 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Pencairan ADD</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Rekomendasi verifikasi berkas pencairan Alokasi Dana Desa tahap berjalan.</p>
+                </div>
+                <button type="button" onclick="openModal('add')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 7: Pencairan Dana Desa (DD) -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Surat Rekomendasi Pencairan Dana Desa (DD)</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Verifikasi dan rekomendasi pencairan Dana Desa dari pusat.</p>
+                </div>
+                <button type="button" onclick="openModal('dd')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 8: Pencairan Bantuan Keuangan (Bankeu) -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Rekomendasi Pencairan Bankeu</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Surat rekomendasi pencairan Bantuan Keuangan (Bankeu) untuk pembangunan desa.</p>
+                </div>
+                <button type="button" onclick="openModal('bankeu')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 9: Penyaluran ADD untuk Penghasilan & Insentif -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">4 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Rekomendasi Penyaluran ADD Siltap &amp; Insentif</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Penyaluran ADD untuk Penghasilan Tetap Kepala Desa, Perangkat, BPD, dan Insentif RT.</p>
+                </div>
+                <button type="button" onclick="openModal('siltap')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+            <!-- Card 10: Pencairan Bagi Hasil Pajak -->
+            <div class="group relative bg-white rounded-3xl p-7 shadow-lg shadow-blue-900/5 border border-blue-100 hover:border-brand-500 hover:shadow-2xl hover:shadow-brand-600/10 transition-all duration-300 flex flex-col justify-between overflow-hidden">
+                <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-500 to-brand-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div>
+                    <div class="flex items-center justify-between mb-5">
+                        <div class="w-14 h-14 p-3.5 bg-brand-50 text-brand-600 border border-brand-100 rounded-2xl flex items-center justify-center text-xl shadow-inner group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100">3 Berkas</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-brand-600 transition-colors mb-2">Rekomendasi Pencairan Bagi Hasil Pajak</h3>
+                    <p class="text-gray-600 text-sm mb-6 leading-relaxed">Pengajuan surat rekomendasi pencairan dana bagi hasil pajak dan retribusi daerah.</p>
+                </div>
+                <button type="button" onclick="openModal('pajak')" class="w-full py-3 px-4 bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white rounded-xl font-semibold transition-all text-sm flex items-center justify-center gap-2 cursor-pointer shadow-xs">
+                    <span>Syarat &amp; Prosedur</span>
+                    <i class="fa-solid fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- STRUKTUR MODAL POP-UP -->
+    <div id="serviceModal" class="fixed inset-0 z-50 flex items-center justify-center bg-gray-900/60 backdrop-blur-xs opacity-0 pointer-events-none modal-transition">
+        <div class="bg-white rounded-3xl max-w-lg w-full mx-4 p-6 sm:p-8 shadow-2xl transform scale-95 modal-transition relative border border-blue-50">
+            
+            <!-- Tombol Tutup (X) -->
+            <button type="button" onclick="closeModal()" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-gray-100 hover:bg-red-100 hover:text-red-600 text-gray-600 flex items-center justify-center transition cursor-pointer">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Header Modal -->
+            <div class="flex items-center gap-4 mb-6">
+                <div id="modalIconContainer" class="w-14 h-14 rounded-2xl flex items-center justify-center text-2xl shrink-0 bg-brand-50 text-brand-600 border border-brand-100">
+                    <!-- Icon diisi via JS -->
+                </div>
+                <div>
+                    <span class="text-xs font-bold text-brand-600 uppercase tracking-wider">Persyaratan Layanan</span>
+                    <h3 id="modalTitle" class="text-lg sm:text-xl font-extrabold text-gray-900 leading-tight mt-0.5">
+                        <!-- Judul diisi via JS -->
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Daftar Persyaratan -->
+            <div class="mb-8">
+                <p class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Berkas yang Harus Dilengkapi:</p>
+                <ul id="modalRequirementsList" class="space-y-2.5">
+                    <!-- List syarat diisi via JS -->
+                </ul>
+            </div>
+
+            <!-- Tombol Tutup Di Bawah -->
+            <button type="button" onclick="closeModal()" class="w-full py-3.5 bg-brand-600 hover:bg-brand-700 text-white rounded-2xl font-bold transition text-sm shadow-lg shadow-brand-600/30 cursor-pointer">
+                Tutup &amp; Mengerti
+            </button>
+        </div>
+    </div>
+
+    <!-- SCRIPT JAVASCRIPT LENGKAP -->
+    <script>
+        const layananModalData = {
+            kades: {
+                title: "Surat Rekomendasi Pengesahan Kepala Desa",
+                icon: "fa-user-tie",
+                requirements: [
+                    "Surat Permohonan dari BPD",
+                    "Berita Acara Hasil Pemilihan Kepala Desa",
+                    "Keputusan Panitia Pemilihan"
+                ]
+            },
+            bpd: {
+                title: "Surat Rekomendasi Peresmian BPD",
+                icon: "fa-building-columns",
+                requirements: [
+                    "Surat Pengantar dari Kepala Desa",
+                    "Daftar Nama Calon Anggota BPD Terpilih",
+                    "Berita Acara Musyawarah Perwakilan"
+                ]
+            },
+            perangkat: {
+                title: "Rekomendasi Pengangkatan Perangkat Desa",
+                icon: "fa-user-gear",
+                requirements: [
+                    "Surat Pengantar Kepala Desa",
+                    "Berita Acara Penjaringan dan Penyaringan Calon",
+                    "Rekomendasi Tertulis dari Camat"
+                ]
+            },
+            pilkades: {
+                title: "Rekomendasi Persetujuan Pilkades",
+                icon: "fa-check-to-slot",
+                requirements: [
+                    "Surat Permohonan Cuti/Persetujuan dari Kepala Desa",
+                    "Surat Pernyataan Kesanggupan Menjalankan Tugas",
+                    "Dokumen Pendukung Pencalonan"
+                ]
+            },
+            bansos: {
+                title: "Surat Rekomendasi Bantuan Sosial (BANSOS)",
+                icon: "fa-hand-holding-hand",
+                requirements: [
+                    "Proposal Permohonan Bantuan",
+                    "Fotocopy KTP Pemohon/Pengurus Kelompok",
+                    "Surat Keterangan Terdaftar dari Desa"
+                ]
+            },
+            add: {
+                title: "Surat Rekomendasi Pencairan Alokasi Dana Desa (ADD)",
+                icon: "fa-file-invoice-dollar",
+                requirements: [
+                    "Surat Pengantar Permohonan Pencairan dari Desa",
+                    "Laporan Realisasi Penyerapan Tahap Sebelumnya",
+                    "APBDes yang Telah Dievaluasi",
+                    "Surat Pernyataan Tanggung Jawab Mutlak (SPTJM)"
+                ]
+            },
+            dd: {
+                title: "Surat Rekomendasi Pencairan Dana Desa (DD)",
+                icon: "fa-coins",
+                requirements: [
+                    "Surat Permohonan Pencairan dari Kepala Desa",
+                    "Peraturan Desa tentang APBDes",
+                    "Laporan Realisasi Penggunaan Tahap Sebelumnya"
+                ]
+            },
+            bankeu: {
+                title: "Rekomendasi Pencairan Bantuan Keuangan (Bankeu)",
+                icon: "fa-landmark",
+                requirements: [
+                    "Surat Pengantar Permohonan dari Kepala Desa",
+                    "Rencana Anggaran Biaya (RAB) Kegiatan",
+                    "Proposal Fisik/Non-Fisik Kegiatan"
+                ]
+            },
+            siltap: {
+                title: "Rekomendasi Penyaluran ADD Siltap & Insentif",
+                icon: "fa-wallet",
+                requirements: [
+                    "Surat Pengantar Permohonan dari Desa",
+                    "Daftar Penerima Penghasilan Tetap (Siltap) & Tunjangan",
+                    "Rekapitulasi Insentif RT/RW dan Staf Desa",
+                    "Surat Pernyataan Keabsahan Data"
+                ]
+            },
+            pajak: {
+                title: "Rekomendasi Pencairan Bagi Hasil Pajak",
+                icon: "fa-percent",
+                requirements: [
+                    "Surat Pengantar Permohonan dari Desa",
+                    "Rincian Alokasi Penggunaan Dana Bagi Hasil Pajak",
+                    "Laporan Pertanggungjawaban Periode Lalu"
+                ]
+            }
+        };
+
+        function openModal(serviceKey) {
+            const data = layananModalData[serviceKey];
+            if (!data) return;
+
+            document.getElementById('modalTitle').innerText = data.title;
+            
+            const iconContainer = document.getElementById('modalIconContainer');
+            iconContainer.innerHTML = `<i class="fa-solid ${data.icon}"></i>`;
+
+            const listEl = document.getElementById('modalRequirementsList');
+            listEl.innerHTML = '';
+            data.requirements.forEach(req => {
+                const li = document.createElement('li');
+                li.className = 'flex items-start gap-3 text-sm text-gray-700 bg-slate-50 p-3 rounded-xl border border-gray-100';
+                li.innerHTML = `<i class="fa-solid fa-circle-check text-brand-600 mt-1 shrink-0"></i><span>${req}</span>`;
+                listEl.appendChild(li);
+            });
+
+            const modal = document.getElementById('serviceModal');
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modal.querySelector('.transform').classList.remove('scale-95');
+            modal.querySelector('.transform').classList.add('scale-100');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('serviceModal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modal.querySelector('.transform').classList.remove('scale-100');
+            modal.querySelector('.transform').classList.add('scale-95');
+        }
+
+        document.getElementById('serviceModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
